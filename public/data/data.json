@@ -117930,5 +117930,281 @@
         ]
       }
     ]
+  },
+  {
+    "sample_number": "12612519",
+    "measuring_point": "Klärwerk Ruhleben",
+    "extraction_date": "02.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "743942,1427"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "578899,6238"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "644725,995"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_11 RSV",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "5080,883148"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "5157,298419"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "5186,584264"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "743942,1427"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "635921,2571"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "775256,5598"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_4 Influenza A",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "50817,86785"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "10314,80251"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "41498,49228"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_5 Influenza B",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "5157,298419"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "5186,584264"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_number": "62606349",
+    "measuring_point": "Klärwerk Schönerlinde",
+    "extraction_date": "02.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "779307,2912"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "965891,7865"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "851427,3001"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_11 RSV",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "0"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "928523,9527"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "1105210,825"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "977255,8734"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_4 Influenza A",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "25560,81469"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "10634,98512"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "5206,776192"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_5 Influenza B",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "0"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_number": "42611620",
+    "measuring_point": "Klärwerk Waßmannsdorf",
+    "extraction_date": "02.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "751463,7035"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "959633,1995"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "697097,3308"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_11 RSV",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "5203,803034"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "5495,944483"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "5267,396329"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "814278,8345"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "1086986,492"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "882545,1885"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_4 Influenza A",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "32978,97946"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "21070,83095"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_5 Influenza B",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "0"
+          }
+        ]
+      }
+    ]
   }
 ]
