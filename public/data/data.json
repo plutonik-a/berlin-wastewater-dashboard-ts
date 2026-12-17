@@ -118707,5 +118707,230 @@
         ]
       }
     ]
+  },
+  {
+    "sample_number": "42611625",
+    "measuring_point": "Flughafen BER",
+    "extraction_date": "13.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "609565,553"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "675888,2805"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "652785,4154"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "614787,6427"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "702993,3959"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "758402,4971"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_number": "62606352",
+    "measuring_point": "Klärwerk Schönerlinde",
+    "extraction_date": "13.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "1385983,955"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "1312557,62"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "1214725,209"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_11 RSV",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "10136,73337"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "5121,354076"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "20493,91361"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "1519253,302"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "1188595,192"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "1168191,337"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_4 Influenza A",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "60832,38991"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "30731,16698"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "66617,08212"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_5 Influenza B",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "5068,266802"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "10242,91096"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "10246,55136"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "sample_number": "42611624",
+    "measuring_point": "Klärwerk Waßmannsdorf",
+    "extraction_date": "13.12.2026",
+    "results": [
+      {
+        "name": "dPCR_1 SARS-CoV-2 (N1)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "1011163,768"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "895452,1591"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "1047765,828"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_11 RSV",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "10225,33277"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "5192,237558"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_2 SARS-CoV-2 (N2)",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "1036848,596"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "1113594,592"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "1194385,34"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_4 Influenza A",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "15338,30128"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "26407,17169"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "36349,95179"
+          }
+        ]
+      },
+      {
+        "name": "dPCR_5 Influenza B",
+        "parameter": [
+          {
+            "name": "copy_number_1",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_2",
+            "result": "0"
+          },
+          {
+            "name": "copy_number_3",
+            "result": "0"
+          }
+        ]
+      }
+    ]
   }
 ]
