@@ -34,10 +34,10 @@ jobs:
         run: npm run build
 
       - name: Serve built site locally
-        run: npx serve dist -l 4173 &
+        run: npm run preview -- --port 4173 --strictPort &
 
       - name: Wait for preview server to be ready
-        run: npx wait-on http://localhost:4173
+        run: npx wait-on --timeout 30000 http://localhost:4173
 
       - name: Cache Playwright browsers
         uses: actions/cache@v5
