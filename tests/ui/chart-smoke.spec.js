@@ -12,16 +12,17 @@
 import { test, expect } from '@playwright/test';
 
 test('Chart renders with data', async ({ page }) => {
-  await page.goto('/'); // baseURL wird automatisch ergänzt
+  const response = await page.goto('/');
+  expect(response?.ok()).toBe(true);
 
   const chartSvg = page.locator('.chart-svg');
   await expect(chartSvg).toBeVisible();
 
-  const points = page.locator('.chart-point');
-  const line = page.locator('.chart-line');
+  const dataElements = chartSvg.locator(
+    '.chart-point:visible, .chart-line:visible'
+  );
 
-  const hasPoints = await points.count();
-  const hasLine = await line.count();
-
-  expect(hasPoints > 0 || hasLine > 0).toBeTruthy();
+  await expect(dataElements.first()).toBeVisible({
+    timeout: 15_000
+  });
 });
